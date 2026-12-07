@@ -1,59 +1,64 @@
-# Flipkart Product Analytics Dashboard
+# 📊 Flipkart Product Analytics Dashboard | Power BI
 
-An interactive **Power BI dashboard** built to explore Flipkart product, sales, discount, rating, seller, return-policy, and inventory data. The report is organized into four pages so users can move from a high-level landing page to focused product and seller analysis.
+An interactive **Power BI Dashboard** designed to analyze Flipkart product performance, sales trends, discounts, customer ratings, seller performance, return policies, and inventory levels.
 
-> **Project file:** `Sales Performance Analytics Dashboard.pbix`  
-> **Tool:** Microsoft Power BI Desktop  
-> **Data model shown in the report:** Flipkart product data and derived analytical tables
+This project transforms product data into meaningful visual insights through interactive dashboards, KPI cards, charts, tables, and filters to support data-driven decision-making.
 
 ---
 
-## Dashboard Preview
+## 🖥️ Dashboard Preview
 
-### 1. Home
-The landing page introduces the Flipkart Product Analytics Dashboard and provides a simple entry point to the report.
+### 1. Home – Dashboard Overview
 
-![Dashboard Home](assets/home.webp)
+<img width="100%" alt="Flipkart Product Analytics Dashboard - Home" src="https://github.com/user-attachments/assets/245723af-4681-4324-bab4-386887f128ad" />
 
 ### 2. Sales Insights
-Highlights product and sales performance through KPI cards, category distribution, top-selling products, and popular buyer sub-categories. Available slicers include main category and sub-category.
 
-![Sales Insights](assets/sales-insights.webp)
+<img width="100%" alt="Sales Insights Dashboard" src="https://github.com/user-attachments/assets/1884dc94-495e-4433-a9db-3e0d7fde1718" />
 
 ### 3. Discounts & Ratings
-Summarizes average discount and average rating, lists top-rated products, and compares average discount across main product categories. The main-category slicer supports focused analysis.
 
-![Discounts and Ratings](assets/discounts-ratings.webp)
+<img width="100%" alt="Discounts and Ratings Dashboard" src="https://github.com/user-attachments/assets/73663f2a-4ec3-4781-b9ca-f3f1070f5bd1" />
 
 ### 4. Inventory & Sellers
-Explores seller-level product counts, return-policy distribution, and low-stock products. Seller and return-policy slicers allow users to narrow the view.
 
-![Inventory and Sellers](assets/inventory-sellers.webp)
+<img width="100%" alt="Inventory and Sellers Dashboard" src="https://github.com/user-attachments/assets/b4b9a4b9-e785-4116-adf6-a682f7b6e358" />
 
 ---
 
-## Key Features
+## 🎯 Project Objectives
 
-- **Sales overview:** total products, total units sold, average price, category mix, top-selling products, and popular sub-categories.
-- **Discount analysis:** average discount overall and by main category.
-- **Product ratings:** average rating and a table of highly rated products.
-- **Seller analysis:** product counts by seller and total seller count.
-- **Return-policy analysis:** distribution of products by return-policy status.
-- **Inventory monitoring:** low-stock product view.
-- **Interactive exploration:** slicers for categories, sub-categories, sellers, and return-policy status, where available on the relevant report pages.
+- Analyze overall product and sales performance.
+- Identify top-selling products and popular sub-categories.
+- Compare discounts across different product categories.
+- Evaluate customer ratings and identify top-rated products.
+- Analyze seller performance and product distribution.
+- Understand return-policy distribution.
+- Monitor low-stock products and inventory levels.
 
-## Report Structure
+## ✨ Key Features
 
-| Page | Purpose | Main visuals / metrics |
-|---|---|---|
-| Home | Project landing page | Dashboard title and navigation |
-| Sales Insights | Understand product and sales performance | KPI cards, category donut chart, top-selling products, popular sub-categories |
-| Discounts & Ratings | Compare discounts and product ratings | Average discount, average rating, top-rated products, discount by category |
-| Inventory & Sellers | Review sellers, returns, and stock | Sellers with most products, total sellers, return-policy distribution, low-stock products |
+| Dashboard Page | Key Features |
+|---|---|
+| Home | Project introduction and dashboard navigation |
+| Sales Insights | Total products, units sold, average price, category distribution, top-selling products |
+| Discounts & Ratings | Average discount, average rating, top-rated products, category-wise discount comparison |
+| Inventory & Sellers | Seller performance, total sellers, return-policy distribution, low-stock products |
 
-## Data Model / Tables
+## 📈 Key Performance Indicators (KPIs)
 
-The Fields pane in the supplied Power BI report shows these analytical tables:
+- **Total Products:** 5,000
+- **Total Units Sold:** 25M
+- **Average Price:** 35.88K
+- **Average Discount:** 26.21%
+- **Average Rating:** 4.00
+- **Total Sellers:** 8
+
+*Values shown are based on the dashboard screenshots and may change with different data or filters.*
+
+## 📂 Dataset & Data Model
+
+The project uses Flipkart product data and the following analytical tables displayed in the Power BI Fields pane:
 
 - `flipkart_products`
 - `category_total_sales`
@@ -65,30 +70,42 @@ The Fields pane in the supplied Power BI report shows these analytical tables:
 - `return_policy_distribution`
 - `low_stock_products`
 
-These names are taken from the report's visible Fields pane. The exact source-file schema, refresh process, and transformation steps are not documented in the screenshots, so they are not assumed here.
+## 🛠️ Tools & Technologies
 
-## Tools & Technologies
+- **Power BI Desktop** – Dashboard development and visualization.
+- **Power Query** – Data preparation and transformation.
+- **Data Modeling** – Organizing analytical tables.
+- **Data Visualization** – KPI cards, bar charts, donut charts, tables, and slicers.
 
-- Microsoft Power BI Desktop
-- Power Query / Power BI data model
-- Power BI visualizations, KPI cards, tables, and slicers
+## 🔍 Interactive Dashboard Capabilities
 
-## How to Open
+The dashboard provides interactive filters to explore:
 
-1. Download or clone this repository.
-2. Open `Sales Performance Analytics Dashboard.pbix` using **Power BI Desktop**.
-3. If Power BI prompts for data-source access or credentials, follow the prompt and update the source path if required.
-4. Select **Refresh** if the original data source is available.
-5. Use the page tabs and slicers to explore the report.
+- Main product categories.
+- Product sub-categories.
+- Seller information.
+- Return-policy status.
 
-> The PBIX file is the interactive report. The screenshots in `assets/` are static previews for visitors who do not have Power BI Desktop.
+Users can select different filter values to explore the corresponding product and seller insights.
 
-## Repository Structure
+## 🚀 How to Run the Project
+
+1. Clone or download this repository.
+2. Install and open Microsoft Power BI Desktop.
+3. Open `Sales Performance Analytics Dashboard.pbix`.
+4. If prompted, configure the required data source.
+5. Refresh the dataset if the original source is available.
+6. Explore all four dashboard pages using the available filters and visuals.
+
+## 📁 Project Structure
 
 ```text
-.
+Flipkart-Product-Analytics-Dashboard/
+│
 ├── README.md
+│
 ├── Sales Performance Analytics Dashboard.pbix
+│
 └── assets/
     ├── home.webp
     ├── sales-insights.webp
@@ -96,15 +113,20 @@ These names are taken from the report's visible Fields pane. The exact source-fi
     └── inventory-sellers.webp
 ```
 
-## Notes
+## 💡 Project Outcome
 
-- The dashboard screenshots show the report as captured in Power BI Desktop.
-- Metrics and rankings are based on the data loaded into the PBIX at the time of capture.
-- This repository documents the visible report features; it does not claim a live connection, automated refresh, or a specific business impact.
+Developed a multi-page interactive Power BI dashboard that brings together sales, product, discount, rating, seller, and inventory analysis.
+
+The dashboard helps users explore product performance, compare categories, evaluate sellers, and monitor inventory-related information through visual reporting.
 
 ---
 
-## Author
+## 👨‍💻 Author
 
-**Your Name**  
-Add your GitHub profile or LinkedIn URL here.
+**Nandhavardhan Achari**
+
+- GitHub: [@nandhavardhanachari1](https://github.com/nandhavardhanachari1)
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
